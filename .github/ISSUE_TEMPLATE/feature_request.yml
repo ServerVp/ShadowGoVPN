@@ -1,0 +1,10 @@
+name: 功能建议 / Feature request
+description: 分享对 ShadowGoVPN 的建议
+body:
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 你的建议
+      description: 请描述希望改进的功能以及使用场景。
+    validations:
+      required: true

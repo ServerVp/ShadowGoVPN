@@ -1,0 +1,30 @@
+name: 问题反馈 / Bug report
+description: 报告使用过程中遇到的问题
+body:
+  - type: markdown
+    attributes:
+      value: 请勿填写密码、支付凭据、个人订阅链接、IP 地址或其他敏感信息。
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述
+      description: 发生了什么？请提供复现步骤及预期结果。
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 设备型号和 Android 版本
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 应用版本及下载渠道
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充信息
+      description: 如需提供截图，请先遮盖个人信息。
