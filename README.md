@@ -2,6 +2,8 @@
 
 [English](README.md) · [Русский](README.ru.md) · [فارسی](README.fa.md)
 
+[Open the multilingual website](https://servervp.github.io/ShadowGoVPN/)
+
 **A simple way to connect and explore the web.**
 
 ShadowGoVPN is an Android VPN app with server selection, connection status, and latency information.
