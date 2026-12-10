@@ -2,7 +2,7 @@
 
 ## 如何安装？
 
-Google Play 和 Android APK 下载入口将在 [首页](../README.md#下载与订阅)公布。安装 APK 时，请核对下载来源，并按 Android 系统提示操作。不同设备的安装步骤可能有所不同。
+Google Play 和 Android APK 下载入口已在 [首页](../README.md#download-and-subscribe)公布。安装 APK 时，请核对下载来源，并按 Android 系统提示操作。不同设备的安装步骤可能有所不同。
 
 ## 如何连接？
 

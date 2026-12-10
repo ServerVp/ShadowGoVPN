@@ -14,12 +14,12 @@ ShadowGoVPN یک برنامه VPN برای اندروید است که امکان
 | --- | --- |
 | Google Play | [دانلود از Google Play](https://play.google.com/store/apps/details?id=jump.hokoapp.goxfreevpn) |
 | فایل APK اندروید | [دانلود APK](https://github.com/ServerVp/ShadowGoVPN/releases/download/v1.1.1/shadowgo-latest.apk) |
-| طرح‌ها و اشتراک وب | [مشاهده طرح‌ها](https://huglb.cinematicstorystudio.com/index.html?platform=android&package=jump.hokoapp.goxfreevpn&lang=fa) |
+| طرح‌ها و اشتراک وب | به‌زودی |
 | وب‌سایت رسمی | [ورود به ShadowGoVPN](https://huglb.cinematicstorystudio.com/index.html?platform=android&package=jump.hokoapp.goxfreevpn&lang=fa) |
 
 ## شروع کار
 
-1. پس از انتشار، برنامه را از Google Play یا لینک رسمی همین مخزن نصب کنید.
+1. برنامه را از Google Play یا لینک رسمی همین مخزن نصب کنید.
 2. برنامه را باز کنید، یک سرور موجود انتخاب کنید و دکمه اتصال را بزنید.
 3. در نخستین اتصال، در صورت درخواست اندروید، اجازه ایجاد اتصال VPN را بدهید.
 

@@ -14,12 +14,12 @@ ShadowGoVPN is an Android VPN app with server selection, connection status, and 
 | --- | --- |
 | Google Play | [Download on Google Play](https://play.google.com/store/apps/details?id=jump.hokoapp.goxfreevpn) |
 | Android APK | [Download APK](https://github.com/ServerVp/ShadowGoVPN/releases/download/v1.1.1/shadowgo-latest.apk) |
-| Web plans and subscription | [Open web plans](https://huglb.cinematicstorystudio.com/index.html?platform=android&package=jump.hokoapp.goxfreevpn&lang=en) |
+| Web plans and subscription | Coming soon |
 | Official website | [Visit ShadowGoVPN](https://huglb.cinematicstorystudio.com/index.html?platform=android&package=jump.hokoapp.goxfreevpn&lang=en) |
 
 ## Get started
 
-1. Once available, install the app from Google Play or the official download link in this repository.
+1. Install the app from Google Play or the official download link in this repository.
 2. Open the app, select an available server, and tap Connect.
 3. On first use, allow Android to create a VPN connection when prompted.
 
