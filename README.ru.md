@@ -10,9 +10,9 @@ ShadowGoVPN — приложение VPN для Android с выбором сер
 
 | Вариант | Доступность |
 | --- | --- |
-| Google Play | Скоро |
-| Android APK | Скоро |
-| Тарифы и подписка на сайте | Скоро |
+| Google Play | [Скачать в Google Play](https://play.google.com/store/apps/details?id=jump.hokoapp.goxfreevpn) |
+| Android APK | [Скачать APK](https://github.com/ServerVp/ShadowGoVPN/releases/download/v1.1.1/shadowgo-latest.apk) |
+| Тарифы и подписка на сайте | [Открыть тарифы](https://huglb.cinematicstorystudio.com/index.html?platform=android&package=jump.hokoapp.goxfreevpn&lang=ru) |
 | Официальный сайт | [Открыть ShadowGoVPN](https://huglb.cinematicstorystudio.com/index.html?platform=android&package=jump.hokoapp.goxfreevpn&lang=ru) |
 
 ## Начало работы
